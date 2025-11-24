@@ -15,4 +15,5 @@ data/
 # Models
 models/
 
-
+# Apple
+.DS_Store
