@@ -5,12 +5,12 @@ This codebase implements a real-time object detection, tracking, and motion-anal
 The system also exposes real-time adjustable parameters (such as confidence and IoU thresholds), enabling interactive tuning and exploration of detection and tracking behavior.
 
 <p align="center">
-  <img src="frames/airplane.png" width="420" /><br/>
+  <img src="frames/airplane.png" width="900" /><br/>
   <em>Figure 1 — Aircraft detection, tracking, and motion vectors.</em>
 </p>
 
 <p align="center">
-  <img src="frames/highway.png" width="420" /><br/>
+  <img src="frames/highway.png" width="900" /><br/>
   <em>Figure 2 — Multi-vehicle detection and tracking on highway footage.</em>
 </p>
 
@@ -20,7 +20,7 @@ The system also exposes real-time adjustable parameters (such as confidence and 
 
 - Download and place a .mp4 video in data/.
 - Download and place YOLO weights .pt file in models/. Weights are available at the YOLO [GitHub repo](https://github.com/ultralytics/ultralytics).
-- Note the default behaviour is to use `yolo11s` as the model argument and `airplane` as the video argument.
+- Note the default behaviour is to use `yolo11s` as the weights argument and `airplane` as the video argument.
 
 ### With uv
 
